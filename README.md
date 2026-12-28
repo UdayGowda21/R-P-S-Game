@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/95ed3c48-780b-473b-83b0-c2d3af0cd5d2
-
 # Rock Paper Scissors Arcade (RPS ARCADE)
 A browser-based arcade Rock Paper Scissors game where you play best-of-3 matches against the computer or share a room code to play with a friend.
 
